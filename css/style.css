@@ -1,0 +1,46 @@
+/* Estilos Gerais */
+body {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Modo Escuro */
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode .card {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border-color: #333;
+}
+
+body.dark-mode .navbar {
+    background-color: #000000 !important;
+}
+
+body.dark-mode .list-group-item {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border-color: #333;
+}
+
+/* Cards do Catálogo */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    background-color: #eee;
+}
+
+.car-card {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+}
+
+.badge-nota {
+    font-size: 1rem;
+}
